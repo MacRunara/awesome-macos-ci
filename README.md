@@ -27,7 +27,6 @@
 - [Bitrise](https://www.bitrise.io) - Mobile-first CI/CD platform with managed macOS stacks for iOS builds.
 - [Buildkite](https://buildkite.com) - Hybrid CI whose agents run on your own Mac hardware behind a hosted control plane.
 - [CircleCI](https://circleci.com) - Hosted CI service offering dedicated macOS executors for Apple platform builds.
-- [Cirrus Runners](https://cirrus-runners.app) - Managed Apple Silicon runners for GitHub Actions, built by the makers of tart.
 - [Codemagic](https://codemagic.io) - CI/CD service focused on Flutter and native mobile apps with macOS build machines.
 - [GitHub Actions](https://github.com/features/actions) - GitHub's built-in CI with hosted macOS runners, free for public repositories.
 - [MacStadium](https://www.macstadium.com) - Dedicated Mac hosting and Orka virtualization for private CI clouds.
