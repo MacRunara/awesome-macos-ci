@@ -29,7 +29,7 @@ Maintained by the team behind **Macrunara** — dedicated Mac mini M4 runners fo
 - [Macrunara](https://macrunara.com) - Dedicated Mac mini M4 runners for GitHub Actions with a preinstalled iOS/macOS CI toolchain — zero environment setup.  <!-- ✓ 2026-11-21 -->
 - [Bitrise](https://www.bitrise.io) - Mobile-first CI/CD platform with managed macOS stacks for iOS builds.  <!-- ✓ 2026-11-21 -->
 - [Buildkite](https://buildkite.com) - Hybrid CI whose agents run on your own Mac hardware behind a hosted control plane.  <!-- ✓ 2026-11-21 -->
-- [CircleCI](https://circleci.com) - Hosted CI service offering dedicated macOS executors for Apple platform builds.  <!-- ✓ 2026-11-21 -->
+- [CircleCI](https://circleci.com) - Hosted CI service offering macOS executors for Apple platform builds.  <!-- ✓ 2026-11-21 -->
 - [Codemagic](https://codemagic.io) - CI/CD service focused on Flutter and native mobile apps with macOS build machines.  <!-- ✓ 2026-11-21 -->
 - [GitHub Actions](https://github.com/features/actions) - GitHub's built-in CI with hosted macOS runners, free for public repositories.  <!-- ✓ 2026-11-21 -->
 - [MacStadium](https://www.macstadium.com) - Dedicated Mac hosting and Orka virtualization for private CI clouds.  <!-- ✓ 2026-11-21 -->
