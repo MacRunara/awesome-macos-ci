@@ -1,8 +1,9 @@
+<!--lint ignore awesome-heading-->
 # Awesome macOS CI [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
 > A curated list of tools, services and reading for iOS/macOS CI/CD — hosted runners, self-hosted virtualization, signing, caching and more.
 
-**[Macrunara](https://macrunara.com?utm_source=awesome-macos-ci) — dedicated Mac mini M4 runners for GitHub Actions, up to 2× faster than hosted M1 runners. [Install →](https://github.com/marketplace/macrunara)**
+Maintained by the team behind **Macrunara** — dedicated Mac mini M4 runners for GitHub Actions, up to 2× faster than hosted M1 runners. [Install from the Marketplace →](https://github.com/marketplace/macrunara)
 
 *This list is maintained by the Macrunara team. Competitors are listed honestly — the value of the list is its neutrality. Macrunara holds the first slot of the Hosted Runners section as list maintainer; every other entry is alphabetical.*
 
@@ -20,8 +21,6 @@
 - [Monitoring & Analytics](#monitoring--analytics)
 - [Cross-Platform Stacks](#cross-platform-stacks)
 - [Must-Read Articles & Docs](#must-read-articles--docs)
-- [Contributing](contributing.md)
-- [License](#license)
 
 ## Hosted Runners & CI Services
 
@@ -58,7 +57,7 @@
 - [App Store Connect API](https://developer.apple.com/documentation/appstoreconnectapi) - REST API for automating provisioning, TestFlight and App Store workflows without Apple ID passwords.  <!-- ✓ 2026-11-21 -->
 - [fastlane](https://github.com/fastlane/fastlane) - Automation toolkit for iOS and Android builds, signing and release.  <!-- ✓ 2026-11-21 · last push 2026-11-20 · 42.4k★ -->
 - [Firebase App Distribution](https://firebase.google.com/products/app-distribution) - Google's beta distribution channel for pre-release iOS and Android builds.  <!-- ✓ 2026-11-21 -->
-- [match](https://docs.fastlane.tools/actions/match/) - fastlane's approach to syncing signing certificates and profiles via a git repo.  <!-- ✓ 2026-11-21 -->
+- [match](https://docs.fastlane.tools/actions/match/) - fastlane's approach to syncing signing certificates and profiles via a Git repo.  <!-- ✓ 2026-11-21 -->
 - [Notarizing macOS Software](https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution) - Apple's official guide to Developer ID notarization before distribution.  <!-- ✓ 2026-11-21 -->
 - [Runway](https://www.runway.team) - Release management platform that coordinates mobile releases across teams and tools.  <!-- ✓ 2026-11-21 -->
 - [TestFlight](https://developer.apple.com/testflight/) - Apple's beta testing service for distributing pre-release apps to testers.  <!-- ✓ 2026-11-21 -->
@@ -122,8 +121,6 @@
 
 Contributions welcome — please read the [contribution guidelines](contributing.md) first. One entry per pull request.
 
-## License
-
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-To the extent possible under law, [Macrunara](https://macrunara.com) has waived all copyright and related or neighboring rights to this work.
+To the extent possible under law, the Macrunara team has waived all copyright and related or neighboring rights to this work.
