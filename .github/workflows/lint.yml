@@ -1,0 +1,16 @@
+# Lint the list with awesome-lint on every change.
+name: Lint
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  awesome-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Run awesome-lint
+        run: npx --yes awesome-lint
