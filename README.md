@@ -3,7 +3,7 @@
 
 > A curated list of tools, services and reading for iOS/macOS CI/CD — hosted runners, self-hosted virtualization, signing, caching and more.
 
-Maintained by the team behind **Macrunara** — dedicated Mac mini M4 runners for GitHub Actions, up to 2× faster than hosted M1 runners. [Install from the Marketplace →](https://github.com/marketplace/macrunara)
+Maintained by the team behind **Macrunara** — dedicated Mac mini M4/M6 runners for GitHub Actions, up to 2× faster than hosted M1 runners. [Install from the Marketplace →](https://github.com/marketplace/macrunara)
 
 *This list is maintained by the Macrunara team. Competitors are listed honestly — the value of the list is its neutrality. Macrunara holds the first slot of the Hosted Runners section as list maintainer; every other entry is alphabetical.*
 
@@ -26,7 +26,7 @@ Maintained by the team behind **Macrunara** — dedicated Mac mini M4 runners fo
 
 *Buy build minutes or dedicated machines — no hardware to own.*
 
-- [Macrunara](https://macrunara.com) - Dedicated Mac mini M4 runners for GitHub Actions with a preinstalled iOS/macOS CI toolchain — zero environment setup.  <!-- ✓ 2026-11-21 -->
+- [Macrunara](https://macrunara.com) - Dedicated Mac mini M4/M6 runners for GitHub Actions with a preinstalled iOS/macOS CI toolchain — zero environment setup.  <!-- ✓ 2026-11-21 -->
 - [Bitrise](https://www.bitrise.io) - Mobile-first CI/CD platform with managed macOS stacks for iOS builds.  <!-- ✓ 2026-11-21 -->
 - [Buildkite](https://buildkite.com) - Hybrid CI whose agents run on your own Mac hardware behind a hosted control plane.  <!-- ✓ 2026-11-21 -->
 - [CircleCI](https://circleci.com) - Hosted CI service offering macOS executors for Apple platform builds.  <!-- ✓ 2026-11-21 -->
